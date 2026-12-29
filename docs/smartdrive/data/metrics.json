@@ -1,0 +1,99 @@
+{
+  "evaluation": {
+    "period": "December 2025 (historical holdout)",
+    "observations": 194928,
+    "zones": 262,
+    "hours": 744,
+    "models": [
+      {
+        "name": "Previous-hour baseline",
+        "mae": 5.4343,
+        "rmse": 16.4411
+      },
+      {
+        "name": "Random Forest",
+        "mae": 3.8293,
+        "rmse": 11.5749
+      },
+      {
+        "name": "Tuned XGBoost",
+        "mae": 3.5497,
+        "rmse": 10.4778
+      }
+    ],
+    "top10_overlap_pct": 82.9,
+    "top10_excluding_airports_pct": 83.88,
+    "rmse_reduction_pct": 36.27
+  },
+  "provenance": {
+    "source": "https://github.com/faridmousazadeh/syracuse-applied-data-science-portfolio/tree/main/IST707/smartdrive",
+    "description": "Original saved course evaluation results, not retrained for this demo. Roughly 48 million 2025 trip records aggregated to 2,162,548 usable zone-hours across 262 zones. Historical observed yellow taxi pickups, not unmet demand, revenue, or live dispatch.",
+    "source_data": "https://data.cityofnewyork.us/d/irx2-vgm4"
+  },
+  "retrospective_slices": {
+    "demand_groups": [
+      {
+        "group": "Low",
+        "zones": 87,
+        "observations": 64728,
+        "model_mae": 0.2807,
+        "model_rmse": 0.51,
+        "baseline_mae": 0.2777,
+        "baseline_rmse": 0.6747
+      },
+      {
+        "group": "Medium",
+        "zones": 87,
+        "observations": 64728,
+        "model_mae": 0.989,
+        "model_rmse": 1.4711,
+        "baseline_mae": 1.1821,
+        "baseline_rmse": 1.9123
+      },
+      {
+        "group": "High",
+        "zones": 88,
+        "observations": 65472,
+        "model_mae": 9.313,
+        "model_rmse": 18.0128,
+        "baseline_mae": 14.7362,
+        "baseline_rmse": 28.297
+      }
+    ],
+    "calendar": [
+      {
+        "group": "Regular days",
+        "observations": 176064,
+        "model_mae": 3.543,
+        "model_rmse": 10.5677,
+        "baseline_mae": 5.6017,
+        "baseline_rmse": 16.9915
+      },
+      {
+        "group": "Christmas Eve",
+        "observations": 6288,
+        "model_mae": 3.8957,
+        "model_rmse": 10.5072,
+        "baseline_mae": 3.9757,
+        "baseline_rmse": 10.0639
+      },
+      {
+        "group": "Christmas Day",
+        "observations": 6288,
+        "model_mae": 3.1255,
+        "model_rmse": 7.3632,
+        "baseline_mae": 3.3643,
+        "baseline_rmse": 8.2061
+      },
+      {
+        "group": "New Year's Eve",
+        "observations": 6288,
+        "model_mae": 3.8164,
+        "model_rmse": 10.5722,
+        "baseline_mae": 4.2754,
+        "baseline_rmse": 11.2732
+      }
+    ],
+    "source": "Saved original notebook outputs: demand groups cell 123; calendar slices cell 129 (zero-based). Historical evaluation, not live monitoring."
+  }
+}

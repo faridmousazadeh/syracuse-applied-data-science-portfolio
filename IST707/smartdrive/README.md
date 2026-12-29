@@ -14,6 +14,18 @@ SmartDrive forecasts the number of observed yellow-taxi pickups per NYC taxi zon
 
 XGBoost improved RMSE by 36.27% relative to the previous-hour baseline. Its top-10 overlap was 82.90% across all zones and 83.88% excluding JFK and LaGuardia airports. The model used chronological splits, zone-hour lag and rolling features, evaluation against multiple baselines, feature ablation, time-series cross-validation and SHAP explanation. It also includes an interactive historical map and prototype.
 
+## Original saved evaluation charts
+
+![December RMSE comparison](figures/model_comparison_2.png)
+
+![December MAE comparison](figures/model_comparison_1.png)
+
+![Top-10 overlap](figures/top10_overlap_1.png)
+
+![SHAP versus gain feature importance](figures/feature_explainability_1.png)
+
+These charts were recovered from the saved original notebook outputs, not newly generated or rerun.
+
 ## Reproduce
 
 1. Install Python and JupyterLab or Notebook.

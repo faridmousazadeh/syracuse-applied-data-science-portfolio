@@ -16,6 +16,8 @@ I combine data science, machine learning, statistical reasoning and database eng
 
 ### SmartDrive results
 
+![Historical evaluation RMSE for SmartDrive](IST707/smartdrive/figures/model_comparison_2.png)
+
 On a held-out December 2025 historical test set of 194,928 zone-hours, the tuned XGBoost model achieved MAE **3.5497** and RMSE **10.4778**, a **36.27% reduction in RMSE** versus the previous-hour baseline. The top-10 zone overlap was **82.90%**. These are historical forecasting metrics, not a guarantee of ride demand, driver earnings or production performance.
 
 ## Browse by course

@@ -16,7 +16,7 @@ This course involved a full end-to-end model-development workflow: exploratory a
 | GloVe embedding clustering | Word vectors, dimensionality reduction, K-means and clustering validation | Original analysis of 150 terms drawn from newsgroups; no copyrighted article text or embeddings are redistributed. |
 | Deep neural network training | CIFAR-10, learning-rate selection, early stopping, batch normalization and regularization | Experiments on image classification; results depend on the original training settings. |
 
-Standalone examples: [supervised tabular workflows](tabular_ml.py), [embedding clustering](embedding_clustering.py), and [neural network experiments](neural_networks.py). These are portfolio adaptations using public datasets or user-supplied source files, not copies of instructor notebooks or answers. Reported historical results above refer to the original coursework; example scripts have not been rerun during publication.
+Standalone examples: [supervised tabular workflows](tabular_ml.py), [embedding clustering](embedding_clustering.py), and [neural network experiments](neural_networks.py). These are portfolio adaptations using public datasets or user-supplied source files, not copies of instructor notebooks or answers. Reported historical results above refer to the original coursework; the tabular demo passed a smoke test using its built-in public breast-cancer dataset (holdout macro-F1 0.9615 on that demonstration, not bank marketing). The original experiments and other demos were not rerun.
 
 ## Weekly lab and participation inventory
 

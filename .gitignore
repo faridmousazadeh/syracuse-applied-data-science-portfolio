@@ -21,3 +21,5 @@ figures/
 outputs/
 data/
 !IST707/smartdrive/reported_metrics.csv
+!IST707/smartdrive/figures/
+!IST707/smartdrive/figures/*.png

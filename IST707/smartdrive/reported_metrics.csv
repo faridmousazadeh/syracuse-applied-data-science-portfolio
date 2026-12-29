@@ -1,0 +1,4 @@
+model,mae,rmse
+Previous-hour baseline,5.4343,16.4411
+Random Forest,3.8293,11.5749
+Tuned XGBoost,3.5497,10.4778

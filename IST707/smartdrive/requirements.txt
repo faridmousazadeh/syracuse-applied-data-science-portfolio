@@ -1,0 +1,14 @@
+pandas
+numpy
+requests
+urllib3
+scikit-learn
+xgboost
+matplotlib
+joblib
+geopandas
+folium
+branca
+ipywidgets
+shap
+jupyterlab

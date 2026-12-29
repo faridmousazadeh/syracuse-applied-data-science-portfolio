@@ -1,0 +1,40 @@
+name: SmartDrive checks
+on:
+  push:
+    paths:
+      - 'smartdrive_api/**'
+      - 'docs/smartdrive/**'
+      - 'tests/test_dashboard.cjs'
+      - '.github/workflows/smartdrive-api.yml'
+  pull_request:
+    paths:
+      - 'smartdrive_api/**'
+      - 'docs/smartdrive/**'
+      - 'tests/test_dashboard.cjs'
+      - '.github/workflows/smartdrive-api.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smartdrive-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: smartdrive_api/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r smartdrive_api/requirements.txt
+      - name: API unit tests
+        run: python -m unittest -v
+        working-directory: smartdrive_api
+      - name: Verify published data and API
+        run: python verify_published_data.py
+        working-directory: smartdrive_api
+      - name: Dashboard model and archived data checks
+        run: node --test tests/test_dashboard.cjs

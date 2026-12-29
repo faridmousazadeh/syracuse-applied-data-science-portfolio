@@ -12,9 +12,11 @@ This course involved a full end-to-end model-development workflow: exploratory a
 |---|---|---|
 | End-to-end bank marketing analysis | Mixed numerical/categorical preprocessing and tree/linear classification | End-to-end EDA, evaluation, stratified cross-validation and tuning. |
 | Missing-data and classifier evaluation | Imputation strategies, leakage-aware preprocessing, Random Forest and other classifiers | Validation-based model comparison and macro-F1 on a 2,000-row modeling exercise. |
-| Bank Marketing Term Deposit Prediction | Histogram gradient boosting and cross-validation | The original project reported **0.487 out-of-fold F1** on 44,211 records; no test-set ground truth was available. |
+| Bank Marketing Term Deposit Prediction | Histogram gradient boosting and cross-validation | The original project reported **0.4926 threshold-tuned out-of-fold positive-class F1** and **0.4868 validation F1** on the 44,211-record training dataset; no test-set ground truth was available. |
 | GloVe embedding clustering | Word vectors, dimensionality reduction, K-means and clustering validation | Original analysis of 150 terms drawn from newsgroups; no copyrighted article text or embeddings are redistributed. |
 | Deep neural network training | CIFAR-10, learning-rate selection, early stopping, batch normalization and regularization | Experiments on image classification; results depend on the original training settings. |
+
+Read the [original experiment case studies and saved charts](case_studies/README.md), including the measured baseline comparisons, methodology and limitations.
 
 Standalone examples: [supervised tabular workflows](tabular_ml.py), [embedding clustering](embedding_clustering.py), and [neural network experiments](neural_networks.py). These are portfolio adaptations using public datasets or user-supplied source files, not copies of instructor notebooks or answers. Reported historical results above refer to the original coursework; the tabular demo passed a smoke test using its built-in public breast-cancer dataset (holdout macro-F1 0.9615 on that demonstration, not bank marketing). The original experiments and other demos were not rerun.
 

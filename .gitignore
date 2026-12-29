@@ -23,3 +23,5 @@ data/
 !IST707/smartdrive/reported_metrics.csv
 !IST707/smartdrive/figures/
 !IST707/smartdrive/figures/*.png
+!IST707/case_studies/figures/
+!IST707/case_studies/figures/*.png

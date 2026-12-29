@@ -26,4 +26,4 @@ Applied R work on data wrangling, visual analysis, modeling and interactive repo
 - [Credit risk](credit_risk.R): optional public UCI Statlog German Credit data; separate train/test split and evaluation.
 - [TB dashboard](tb_dashboard/app.R): fresh Shiny implementation with a user-supplied public aggregate CSV; no course-specific raw files are included.
 
-These are new, standalone portfolio examples of the techniques, not exports of graded assignment answers. The exact original weekly submissions and personal data are excluded. Example scripts have not been rerun during publication; see their required packages and expected inputs.
+These are new, standalone portfolio examples of the techniques, not exports of graded assignment answers. The exact original weekly submissions and personal data are excluded. The local R interpreter failed to start during publication; the example scripts are not runtime-verified. See their required packages and expected inputs.

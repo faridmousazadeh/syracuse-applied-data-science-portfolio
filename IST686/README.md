@@ -25,4 +25,4 @@ My graduate statistical analysis work ranges from probability simulations throug
 
 ### Portfolio code
 
-The demonstration script uses public built-in R datasets, synthetic simulations and optional public VIX data supplied by the reader. It intentionally uses fresh examples rather than reproducing assignment questions, answers or student-level datasets. It has not been independently executed in this publication step.
+The demonstration script uses public built-in R datasets, synthetic simulations and optional public VIX data supplied by the reader. It intentionally uses fresh examples rather than reproducing assignment questions, answers or student-level datasets. The local R interpreter failed to start during publication, so this example has not been runtime-verified.

@@ -9,7 +9,7 @@ I combine data science, machine learning, statistical reasoning and database eng
 | Project | What it demonstrates |
 |---|---|
 | [SmartDrive – NYC taxi pickup forecasting](IST707/smartdrive/README.md) | End-to-end data collection from NYC Open Data, time-series feature engineering, Random Forest, XGBoost, SHAP and historical map-based forecasts. |
-| [Bank marketing response prediction](IST707/README.md#supervised-learning-projects) | Mixed-type tabular preprocessing, stratified validation, imbalanced classification and F1 evaluation. |
+| [Bank marketing response prediction and original ML charts](IST707/case_studies/README.md) | Mixed-type tabular preprocessing, stratified validation, imbalanced classification and F1 evaluation. |
 | [Credit risk, air quality, WHO data and geospatial analysis](IST687/README.md) | R analytics, visualization, regression, classification and interactive reporting. |
 | [Quantitative modeling and change-point analysis](IST686/README.md) | Statistical inference, Bayesian model comparison, regression diagnostics and time-series analysis. |
 | [Database engineering and SQL projects](IST659/README.md) | Relational modeling, business queries, T-SQL procedures, indexing and transaction safety. |
